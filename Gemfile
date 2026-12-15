@@ -4,6 +4,7 @@ source 'https://rubygems.org'
 gemspec
 
 group :development, :test do
+  gem 'actionmailer', '>= 6.0' # needed for devise
   gem 'activeadmin', '~> 4.0.0.beta13' # to test activeadmin integration
   gem 'importmap-rails' # needed for activeadmin
   gem 'capybara', '~> 3.0'
