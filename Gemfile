@@ -6,7 +6,7 @@ gemspec
 group :development, :test do
   gem 'activeadmin', '~> 4.0.0.beta13' # to test activeadmin integration
   gem 'importmap-rails' # needed for activeadmin
-  gem 'capybara', '~> 3.0'
+  gem 'capybara', github: 'teamcapybara/capybara' # use published gem after #2865 is fixed
   gem 'csv' # needed for activeadmin, standalone on Ruby >= 3.4
   gem 'debug'
   gem 'devise', '~> 4.8' # to test auth feature
