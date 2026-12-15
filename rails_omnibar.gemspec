@@ -19,7 +19,6 @@ Gem::Specification.new do |spec|
   spec.required_ruby_version = '>= 2.7'
 
   spec.add_dependency 'actionpack', '>= 6.0'
-  spec.add_dependency 'activerecord', '>= 6.0'
   spec.add_dependency 'js_regex'
   spec.add_dependency 'railties', '>= 6.0'
 end
