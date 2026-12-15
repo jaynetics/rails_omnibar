@@ -9,7 +9,7 @@ group :development, :test do
   gem 'capybara', github: 'teamcapybara/capybara' # use published gem after #2865 is fixed
   gem 'csv' # needed for activeadmin, standalone on Ruby >= 3.4
   gem 'debug'
-  gem 'devise', '~> 4.8' # to test auth feature
+  gem 'devise', '~> 5.0' # to test auth feature
   gem 'factory_bot_rails', '~> 6.0'
   gem 'puma', '~> 6.0'
   gem 'rake', '~> 13.2'
